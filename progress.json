@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:12:44.327Z",
+  "generated_at": "2026-12-14T19:30:59.615Z",
   "items": {
     "intuition:match-score": {
       "kind": "intuition",
@@ -182,6 +182,19 @@
       "last_pushed_at": "2026-12-14T19:12:45.351Z",
       "language": "sql",
       "lines": 7
+    },
+    "problem:1151": {
+      "kind": "problem",
+      "id": "1151",
+      "title": "First N Fibonacci Numbers",
+      "difficulty": "easy",
+      "category": "Algorithms",
+      "url": "https://www.deep-ml.com/problems/1151",
+      "path": "problems/1151-first-n-fibonacci-numbers",
+      "first_solved_at": "2026-12-14T19:31:00.548Z",
+      "last_pushed_at": "2026-12-14T19:31:00.548Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
