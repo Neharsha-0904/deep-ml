@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:52:28.085Z",
+  "generated_at": "2026-12-14T18:52:53.507Z",
   "items": {
     "intuition:match-score": {
       "kind": "intuition",
@@ -117,6 +117,19 @@
       "last_pushed_at": "2026-12-14T18:52:29.199Z",
       "language": "sql",
       "lines": 5
+    },
+    "problem:1108": {
+      "kind": "problem",
+      "id": "1108",
+      "title": "Average per group",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1108",
+      "path": "problems/1108-average-per-group",
+      "first_solved_at": "2026-12-14T18:52:54.628Z",
+      "last_pushed_at": "2026-12-14T18:52:54.628Z",
+      "language": "sql",
+      "lines": 4
     }
   }
 }
