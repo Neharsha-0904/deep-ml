@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-14T18:28:57.540Z",
+  "items": {
+    "intuition:match-score": {
+      "kind": "intuition",
+      "id": "match-score",
+      "title": "Match score",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/match-score",
+      "path": "intuition/match-score-match-score",
+      "first_solved_at": "2026-12-14T18:28:54.364Z",
+      "last_pushed_at": "2026-12-14T18:28:54.364Z",
+      "language": "python",
+      "lines": 7
+    }
+  }
+}
