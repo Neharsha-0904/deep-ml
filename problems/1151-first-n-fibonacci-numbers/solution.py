@@ -10,7 +10,10 @@ def first_n_fibonacci(n):
         else:
             return [0,1,1]
     x=[0,1,1]
+    s,f=1,1
     for i in range(3,n):
-        x.append(x[-1]+x[-2])
+        f=s+f 
+        s=f-s
+        x.append(f)
     return x
     pass
