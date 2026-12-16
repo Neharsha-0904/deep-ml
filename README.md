@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**19** solved · 16 problems · 0 labs · 0 math · 3 intuition
+**20** solved · 16 problems · 0 labs · 1 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -28,6 +28,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Top N with LIMIT](https://www.deep-ml.com/problems/1106) | easy | 2026-12-14 | [solution](problems/1106-top-n-with-limit) |
 | [Top-K Largest Elements in a List](https://www.deep-ml.com/problems/1137) | easy | 2026-12-14 | [solution](problems/1137-top-k-largest-elements-in-a-list) |
 | [Your first JOIN](https://www.deep-ml.com/problems/1109) | easy | 2026-12-14 | [solution](problems/1109-your-first-join) |
+
+## Math
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-12-16 | [solution](math/0010-matrix-multiplication) |
 
 ## Intuition
 
