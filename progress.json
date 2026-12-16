@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:50:56.898Z",
+  "generated_at": "2026-12-16T05:58:06.431Z",
   "items": {
     "intuition:match-score": {
       "kind": "intuition",
@@ -281,9 +281,9 @@
       "url": "https://www.deep-ml.com/problems/1216",
       "path": "problems/1216-binary-search-for-value-or-closest-index",
       "first_solved_at": "2026-12-16T05:50:56.112Z",
-      "last_pushed_at": "2026-12-16T05:50:56.112Z",
+      "last_pushed_at": "2026-12-16T05:58:05.312Z",
       "language": "python",
-      "lines": 20
+      "lines": 25
     }
   }
 }

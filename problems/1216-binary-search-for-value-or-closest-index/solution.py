@@ -4,17 +4,22 @@ def binary_search_closest(arr, target):
     if len(arr)==0:
         return -1
     l,h=0,len(arr)-1
-    m=l+(h-l)//2
     while l<=h:
+        m=l+(h-l)//2
         if arr[m]==target:
             return m
         elif target>arr[m]:
             l=m+1
         else:
             h=m-1
-        m=l+(h-l)//2
-    if m<0:
+    if l>=len(arr):
+        return len(arr)-1
+    if h<=0:
         return 0
-    return m
+    if abs(arr[l]-target)<abs(arr[h]-target):
+        return l 
+    return h
+    
+   
 
     pass
