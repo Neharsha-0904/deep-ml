@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:02:24.388Z",
+  "generated_at": "2026-12-16T05:50:56.898Z",
   "items": {
     "intuition:match-score": {
       "kind": "intuition",
@@ -271,6 +271,19 @@
       "last_pushed_at": "2026-12-16T02:02:23.666Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:1216": {
+      "kind": "problem",
+      "id": "1216",
+      "title": "Binary Search for Value or Closest Index",
+      "difficulty": "medium",
+      "category": "Algorithms",
+      "url": "https://www.deep-ml.com/problems/1216",
+      "path": "problems/1216-binary-search-for-value-or-closest-index",
+      "first_solved_at": "2026-12-16T05:50:56.112Z",
+      "last_pushed_at": "2026-12-16T05:50:56.112Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
