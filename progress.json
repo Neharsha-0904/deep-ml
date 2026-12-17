@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:12:29.049Z",
+  "generated_at": "2026-12-17T18:14:09.554Z",
   "items": {
     "intuition:match-score": {
       "kind": "intuition",
@@ -297,6 +297,19 @@
       "last_pushed_at": "2026-12-16T06:12:27.427Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:1161": {
+      "kind": "problem",
+      "id": "1161",
+      "title": "Count Subarrays Summing to K (Prefix-Sum Hash Map)",
+      "difficulty": "medium",
+      "category": "Algorithms",
+      "url": "https://www.deep-ml.com/problems/1161",
+      "path": "problems/1161-count-subarrays-summing-to-k-prefix-sum-hash-map",
+      "first_solved_at": "2026-12-17T18:14:08.521Z",
+      "last_pushed_at": "2026-12-17T18:14:08.521Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
